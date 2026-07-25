@@ -65,5 +65,3 @@ class MyApp extends StatelessWidget {
   }
 }
 ~~~
-
-# StatefullWidget

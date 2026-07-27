@@ -102,9 +102,9 @@ class MyPageHome extends StatelessWidget {
 - Columnとセット
 
 # SingleChildScrollView
-1. Summary
+## 1. Summary
 見切れた子widgetをスクロールできるようにする
-2. Code
+## 2. Code
 ```dart
 import 'package:flutter/material.dart';
 
@@ -318,6 +318,60 @@ class MyPageHome extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+```
+
+# ListTile
+## 1. Summary
+リストの一つの項目を作る
+## 2. Points
+- ListViewとセットで使う
+## 3. Code
+```dart
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(title: 'LayoutWidgetSample', home: const FruitListWidget());
+  }
+}
+
+class FruitListWidget extends StatelessWidget {
+  const FruitListWidget({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title:Text('FruitList')),
+      body: ListView(
+        children: [
+          ListTile(
+            leading: Icon(Icons.circle),
+            title: Text('Apple'),
+            subtitle: Text('red'),
+          ),
+          ListTile(
+            leading: Icon(Icons.circle),
+            title: Text('Banana'),
+            subtitle: Text('yellow'),
+          ),
+          ListTile(
+            leading: Icon(Icons.circle),
+            title: Text('Grape'),
+            subtitle: Text('purple'),
+          )
+        ],
+      )
     );
   }
 }

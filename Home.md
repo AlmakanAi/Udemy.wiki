@@ -7,3 +7,5 @@ Welcome to the Udemy wiki!
 1. [[イベントを発生させるためのwidget]]
 1. [[レイアウト関連のwidget]]
 1. [[プロパティの設定に使われるクラス]]
+1. [[State]]
+1. [[テキスト入力関連のwidget]]

@@ -100,6 +100,8 @@ class _MyHomePageState extends State<MyHomePage> {
 画面下部にナビゲーションメニューを配置するときに使う
 ## 2. points
 -  ルーティングではなく、状態として実装する。
+-  onTapのコールバックの引数には自動的にタップされた配列のインデックスが渡される。
+
 ## 3. Code
 ```dart
 import 'package:flutter/material.dart';

@@ -10,4 +10,4 @@ Welcome to the Udemy wiki!
 1. [[State]]
 1. [[テキスト入力関連のwidget]]
 1. [[画面遷移]]
-1. [[]]
+1. [[画面遷移関連のwidget]]

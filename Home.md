@@ -15,3 +15,4 @@ Welcome to the Udemy wiki!
 # Dartの文法
 1. [[変数の宣言]]
 1. [[変数の型]]
+1. [[配列]]
